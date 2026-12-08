@@ -1,0 +1,3 @@
+.intro-side{display:flex;flex-direction:column;align-items:flex-start;gap:30px}
+.profile-photo{display:block;width:160px;height:160px;max-width:100%;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 10px 32px #14181120}
+@media(max-width:700px){.intro-side{flex-direction:row;align-items:center;justify-content:space-between;gap:18px}.profile-photo{width:112px;height:112px}}
